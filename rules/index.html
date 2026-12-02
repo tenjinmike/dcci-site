@@ -9,9 +9,15 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/icon-512.png" sizes="512x512">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="데이터센터역량인증원 (DCCI)">
+<meta property="og:title" content="자격관리·운영 규정 — 데이터센터운영관리사 2급">
+<meta property="og:description" content="검정방법, 과목, 합격기준, 응시료와 환불, 유효기간 3년과 보수교육 8시간. 한국어·English·日本語.">
+<meta property="og:url" content="https://dcci.co.kr/rules/">
 <meta property="og:image" content="https://dcci.co.kr/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="데이터센터운영관리사 2급 — 데이터센터역량인증원(DCCI)">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://dcci.co.kr/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1105,10 +1111,18 @@ recovery, records and reporting</td>
 </table>
 </article>
 <footer data-nosnippet>
-  데이터센터운영관리사는 현재 민간자격 등록을 준비 중이며, 이 규정은 등록된 날부터 시행합니다. 등록번호는 등록 후 게시합니다.<br>
+  <div id="f-ko">데이터센터운영관리사는 현재 민간자격 등록을 준비 중이며, 이 규정은 등록된 날부터 시행합니다. 등록번호는 등록 후 게시합니다.<br>
   상호 블루아이티 · 대표 임성민 · 사업자등록번호 625-15-02359 · 통신판매업 신고번호 제2026-수원영통-1408호 (<a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=6251502359" target="_blank" rel="noopener">사업자정보 확인</a>) · admin@dcci.co.kr<br>
   <a href="/privacy/">개인정보 처리방침</a><br>
-  「데이터센터역량인증원」·「DCCI」는 출원 중인 상표(™)입니다. &copy; 2026 블루아이티
+  「데이터센터역량인증원」·「DCCI」는 출원 중인 상표(™)입니다. &copy; 2026 블루아이티</div>
+  <div id="f-en" hidden>The DC Operations Manager qualification is in preparation for registration as a private qualification; these rules take effect on the date of registration, and the registration number will be posted afterwards.<br>
+  BLUE IT · CEO Sungmin Lim · Business registration no. 625-15-02359 · Mail-order business report no. 2026-Suwon Yeongtong-1408 (<a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=6251502359" target="_blank" rel="noopener">Verify business info</a>) · admin@dcci.co.kr<br>
+  <a href="/privacy/?lang=en">Privacy policy</a><br>
+  DCCI™ and 데이터센터역량인증원™ are trademarks with applications pending. &copy; 2026 BLUE IT</div>
+  <div id="f-ja" hidden>データセンター運用管理士は現在、民間資格の登録を準備中で、本規程は登録日から施行します。登録番号は登録後に掲載します。<br>
+  商号 BLUE IT（블루아이티） · 代表 イム・ソンミン · 事業者登録番号 625-15-02359 · 通信販売業申告番号 第2026-水原霊通-1408号（<a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=6251502359" target="_blank" rel="noopener">事業者情報の確認</a>） · admin@dcci.co.kr<br>
+  <a href="/privacy/?lang=ja">個人情報処理方針</a><br>
+  「데이터센터역량인증원」「DCCI」は出願中の商標（™）です。&copy; 2026 BLUE IT</div>
 </footer>
 </div>
 <script>
@@ -1119,7 +1133,7 @@ recovery, records and reporting</td>
   var T={ko:'자격관리·운영 규정 | 데이터센터운영관리사 — 데이터센터역량인증원',en:'Management and Operation Rules | DC Operations Manager — DCCI',ja:'資格管理・運営規程 | データセンター運用管理士 — DCCI'};
   function set(l){
     if(!N[l]) l='en';
-    ['ko','en','ja'].forEach(function(x){document.getElementById(x).hidden=x!==l;document.getElementById('dl-'+x).hidden=x!==l;});
+    ['ko','en','ja'].forEach(function(x){document.getElementById(x).hidden=x!==l;document.getElementById('dl-'+x).hidden=x!==l;document.getElementById('f-'+x).hidden=x!==l;});
     document.documentElement.lang = l;
     document.title = T[l];
     document.getElementById('bn').innerHTML=N[l][0]; document.getElementById('bs').innerHTML=N[l][1];
